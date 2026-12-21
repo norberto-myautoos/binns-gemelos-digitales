@@ -1,0 +1,130 @@
+{
+  "started": "2026-12-07T01:01:03",
+  "chunks": [
+    {
+      "chunk": "scenario_n10_noise00__B_twostageIC_mufix.csv",
+      "status": "done",
+      "rows": 480,
+      "elapsed_s": 9.5
+    },
+    {
+      "chunk": "scenario_n10_noise00__A_ode_direct.csv",
+      "status": "done",
+      "rows": 480,
+      "elapsed_s": 9.8
+    },
+    {
+      "chunk": "scenario_n10_noise00__C_twostageIC_free.csv",
+      "status": "done",
+      "rows": 480,
+      "elapsed_s": 9.3
+    },
+    {
+      "chunk": "scenario_n10_noise00__D_joint_physfix.csv",
+      "status": "done",
+      "rows": 480,
+      "elapsed_s": 9.4
+    },
+    {
+      "chunk": "scenario_n10_noise00__E_joint_E1_hist.csv",
+      "status": "done",
+      "rows": 480,
+      "elapsed_s": 9.6
+    },
+    {
+      "chunk": "scenario_n10_noise10__B_twostageIC_mufix.csv",
+      "status": "done",
+      "rows": 480,
+      "elapsed_s": 9.3
+    },
+    {
+      "chunk": "scenario_n10_noise10__A_ode_direct.csv",
+      "status": "done",
+      "rows": 480,
+      "elapsed_s": 9.6
+    },
+    {
+      "chunk": "scenario_n10_noise10__C_twostageIC_free.csv",
+      "status": "done",
+      "rows": 480,
+      "elapsed_s": 9.2
+    },
+    {
+      "chunk": "scenario_n10_noise10__D_joint_physfix.csv",
+      "status": "done",
+      "rows": 480,
+      "elapsed_s": 9.4
+    },
+    {
+      "chunk": "scenario_n10_noise10__E_joint_E1_hist.csv",
+      "status": "done",
+      "rows": 480,
+      "elapsed_s": 9.5
+    },
+    {
+      "chunk": "scenario_n20_noise00__B_twostageIC_mufix.csv",
+      "status": "done",
+      "rows": 480,
+      "elapsed_s": 9.4
+    },
+    {
+      "chunk": "scenario_n20_noise00__A_ode_direct.csv",
+      "status": "done",
+      "rows": 480,
+      "elapsed_s": 9.5
+    },
+    {
+      "chunk": "scenario_n20_noise00__C_twostageIC_free.csv",
+      "status": "done",
+      "rows": 480,
+      "elapsed_s": 9.5
+    },
+    {
+      "chunk": "scenario_n20_noise00__D_joint_physfix.csv",
+      "status": "done",
+      "rows": 480,
+      "elapsed_s": 9.5
+    },
+    {
+      "chunk": "scenario_n20_noise00__E_joint_E1_hist.csv",
+      "status": "done",
+      "rows": 480,
+      "elapsed_s": 9.2
+    },
+    {
+      "chunk": "scenario_n20_noise10__B_twostageIC_mufix.csv",
+      "status": "done",
+      "rows": 480,
+      "elapsed_s": 9.5
+    },
+    {
+      "chunk": "scenario_n20_noise10__A_ode_direct.csv",
+      "status": "done",
+      "rows": 480,
+      "elapsed_s": 9.7
+    },
+    {
+      "chunk": "scenario_n20_noise10__C_twostageIC_free.csv",
+      "status": "done",
+      "rows": 480,
+      "elapsed_s": 9.4
+    },
+    {
+      "chunk": "scenario_n20_noise10__D_joint_physfix.csv",
+      "status": "done",
+      "rows": 480,
+      "elapsed_s": 9.4
+    },
+    {
+      "chunk": "scenario_n20_noise10__E_joint_E1_hist.csv",
+      "status": "done",
+      "rows": 480,
+      "elapsed_s": 9.5
+    }
+  ],
+  "n_jobs": 20,
+  "n_rows": 9600,
+  "total_rows": 9600,
+  "total_elapsed_s": 189.8,
+  "finished": "2026-12-07T01:04:13"
+}
