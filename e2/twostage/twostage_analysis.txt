@@ -1,0 +1,79 @@
+TWO-STAGE: agregación
+Pacientes: ['P000', 'P001', 'P002', 'P003', 'P004', 'P005', 'P006', 'P007', 'P008', 'P009', 'P010', 'P011', 'P012', 'P013', 'P014', 'P015', 'P016', 'P017', 'P018', 'P019', 'P020', 'P021', 'P022', 'P023', 'P024', 'P025', 'P026', 'P027', 'P028', 'P029', 'P030', 'P031']
+Escenarios: ['early_n10_noise00', 'early_n10_noise10', 'equi_n10_noise00', 'equi_n10_noise10', 'equi_n20_noise00', 'equi_n20_noise10']
+
+GSI por método y escenario:
+method             binn_joint_A  binn_joint_A_earlypilot  control_true_dense  ode_direct  twostage_free  twostage_mu_fixed
+scenario                                                                                                                  
+early_n10_noise00           NaN                    0.367                 1.0       1.000          0.234              0.282
+early_n10_noise10           NaN                      NaN                 1.0       0.451          0.210              0.288
+equi_n10_noise00          0.406                      NaN                 1.0       1.000          0.410              0.546
+equi_n10_noise10          0.407                      NaN                 1.0       0.463          0.399              0.469
+equi_n20_noise00          0.407                      NaN                 1.0       1.000          0.432              0.566
+equi_n20_noise10          0.407                      NaN                 1.0       0.532          0.437              0.534
+
+R² por escenario y parámetro:
+method                   binn_joint_A  binn_joint_A_earlypilot  control_true_dense  ode_direct  twostage_free  twostage_mu_fixed
+scenario          param                                                                                                         
+early_n10_noise00 alpha           NaN                    0.057                 1.0       1.000         -2.516             -2.364
+                  beta            NaN                   -6.554                 1.0       1.000          0.268              0.375
+                  mu              NaN                   -0.102                 1.0       1.000         -1.566             -0.004
+                  rho             NaN                   -0.771                 1.0       1.000         -4.722             -4.687
+early_n10_noise10 alpha           NaN                      NaN                 1.0      -2.099         -4.599             -4.456
+                  beta            NaN                      NaN                 1.0       0.892         -0.129             -0.379
+                  mu              NaN                      NaN                 1.0      -3.815         -6.499             -0.004
+                  rho             NaN                      NaN                 1.0      -2.855         -3.751             -4.025
+equi_n10_noise00  alpha        -0.031                      NaN                 1.0       1.000          0.017              0.261
+                  beta         -2.567                      NaN                 1.0       1.000          0.874              0.738
+                  mu           -0.003                      NaN                 1.0       1.000         -1.929             -0.004
+                  rho          -0.074                      NaN                 1.0       1.000         -0.707             -0.073
+equi_n10_noise10  alpha        -0.028                      NaN                 1.0      -2.404         -0.620             -0.462
+                  beta         -2.515                      NaN                 1.0       0.919          0.747              0.643
+                  mu            0.004                      NaN                 1.0      -2.446         -2.963             -0.004
+                  rho          -0.093                      NaN                 1.0      -2.408         -1.182             -1.280
+equi_n20_noise00  alpha        -0.027                      NaN                 1.0       1.000          0.086              0.326
+                  beta         -2.523                      NaN                 1.0       1.000          0.907              0.797
+                  mu           -0.005                      NaN                 1.0       1.000         -1.728             -0.004
+                  rho          -0.059                      NaN                 1.0       1.000         -0.575              0.018
+equi_n20_noise10  alpha        -0.029                      NaN                 1.0      -0.883         -0.457             -0.235
+                  beta         -2.504                      NaN                 1.0       0.954          0.846              0.848
+                  mu           -0.008                      NaN                 1.0      -4.135         -4.567             -0.004
+                  rho          -0.055                      NaN                 1.0      -1.284         -0.897             -0.935
+
+RMSE denso medio (etapa 1 red / etapa 2 ODE):
+                   rmse_dense_stage1_net  rmse_dense_fit_free  rmse_dense_fit_mu_fixed
+scenario                                                                              
+early_n10_noise00                 0.1222               0.1187                   0.1169
+early_n10_noise10                 0.1299               0.1136                   0.1108
+equi_n10_noise00                  0.0229               0.0104                   0.0124
+equi_n10_noise10                  0.0552               0.0318                   0.0306
+equi_n20_noise00                  0.0230               0.0096                   0.0116
+equi_n20_noise10                  0.0434               0.0237                   0.0238
+
+MAE por método, escenario y parámetro:
+method                   binn_joint_A  binn_joint_A_earlypilot  control_true_dense  ode_direct  twostage_free  twostage_mu_fixed
+scenario          param                                                                                                         
+early_n10_noise00 alpha           NaN                   0.0752                 0.0      0.0000         0.3829             0.3704
+                  beta            NaN                   0.0602                 0.0      0.0000         0.0264             0.0273
+                  mu              NaN                   0.0658                 0.0      0.0000         0.0681             0.0474
+                  rho             NaN                   0.0669                 0.0      0.0000         0.2616             0.2613
+early_n10_noise10 alpha           NaN                      NaN                 0.0      0.2585         0.4023             0.4006
+                  beta            NaN                      NaN                 0.0      0.0103         0.0301             0.0344
+                  mu              NaN                      NaN                 0.0      0.0897         0.1152             0.0474
+                  rho             NaN                      NaN                 0.0      0.1621         0.2277             0.2354
+equi_n10_noise00  alpha        0.1885                      NaN                 0.0      0.0000         0.1744             0.1371
+                  beta         0.0733                      NaN                 0.0      0.0000         0.0139             0.0212
+                  mu           0.0472                      NaN                 0.0      0.0000         0.0799             0.0474
+                  rho          0.0961                      NaN                 0.0      0.0000         0.1316             0.0987
+equi_n10_noise10  alpha        0.1896                      NaN                 0.0      0.2671         0.2043             0.1965
+                  beta         0.0726                      NaN                 0.0      0.0095         0.0187             0.0226
+                  mu           0.0471                      NaN                 0.0      0.0764         0.0838             0.0474
+                  rho          0.0965                      NaN                 0.0      0.1571         0.1302             0.1436
+equi_n20_noise00  alpha        0.1881                      NaN                 0.0      0.0000         0.1675             0.1295
+                  beta         0.0727                      NaN                 0.0      0.0000         0.0114             0.0188
+                  mu           0.0473                      NaN                 0.0      0.0000         0.0775             0.0474
+                  rho          0.0956                      NaN                 0.0      0.0000         0.1266             0.0941
+equi_n20_noise10  alpha        0.1881                      NaN                 0.0      0.1649         0.1807             0.1622
+                  beta         0.0725                      NaN                 0.0      0.0073         0.0145             0.0142
+                  mu           0.0473                      NaN                 0.0      0.0892         0.0975             0.0474
+                  rho          0.0955                      NaN                 0.0      0.1019         0.1199             0.1182

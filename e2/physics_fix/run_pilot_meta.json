@@ -1,0 +1,30 @@
+{
+  "n_jobs": 160,
+  "n_ok": 160,
+  "n_fail": 0,
+  "elapsed_min": 17.70184533596039,
+  "patients": [
+    "P000",
+    "P001",
+    "P002",
+    "P003",
+    "P004",
+    "P005",
+    "P006",
+    "P007"
+  ],
+  "lambdas": [
+    0.0,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "scenarios": [
+    "scenario_n10_noise00",
+    "scenario_n10_noise10",
+    "scenario_n20_noise00",
+    "scenario_n20_noise10"
+  ],
+  "failures": []
+}

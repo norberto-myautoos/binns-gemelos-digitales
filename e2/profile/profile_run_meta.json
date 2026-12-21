@@ -1,0 +1,21 @@
+{
+  "n_units": 32,
+  "n_profile_fits": 1568,
+  "elapsed_s_total": 2205.8,
+  "patients": [
+    "P000",
+    "P001",
+    "P002",
+    "P003",
+    "P004",
+    "P005",
+    "P006",
+    "P007"
+  ],
+  "scenarios": [
+    "n10_noise00",
+    "n10_noise10",
+    "n20_noise00",
+    "n20_noise10"
+  ]
+}

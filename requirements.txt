@@ -1,0 +1,11 @@
+# Versiones exactas del entorno usado (Python 3.12.3, CPU).
+# torch es la variante CPU: si pip instala la de CUDA, reinstálalo con
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.9.1
+torch==2.15.0+cpu
+# matplotlib solo se usa para las figuras del artículo
+# (articulo/figuras/generar_figuras.py); se generó con la 3.6.3 del sistema.
+matplotlib>=3.6

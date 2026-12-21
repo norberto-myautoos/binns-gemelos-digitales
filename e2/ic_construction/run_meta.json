@@ -1,0 +1,46 @@
+{
+  "arms": [
+    "D",
+    "E"
+  ],
+  "scenarios": [
+    "equi_n10_noise00",
+    "equi_n10_noise10",
+    "equi_n20_noise00",
+    "equi_n20_noise10"
+  ],
+  "patients": [
+    "P008",
+    "P009",
+    "P010",
+    "P011",
+    "P012",
+    "P013",
+    "P014",
+    "P015",
+    "P016",
+    "P017",
+    "P018",
+    "P019",
+    "P020",
+    "P021",
+    "P022",
+    "P023",
+    "P024",
+    "P025",
+    "P026",
+    "P027",
+    "P028",
+    "P029",
+    "P030",
+    "P031"
+  ],
+  "n_jobs_total": 192,
+  "n_done_this_run": 192,
+  "n_skipped": 0,
+  "elapsed_s": 1486.6798205375671,
+  "epochs": 500,
+  "lr": 0.001,
+  "n_members": 5,
+  "mu_fixed": 0.105
+}

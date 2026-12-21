@@ -1,0 +1,40 @@
+{
+  "n_jobs": 192,
+  "n_ok": 192,
+  "n_fail": 0,
+  "elapsed_min": 30.75331459840139,
+  "patients": [
+    "P008",
+    "P009",
+    "P010",
+    "P011",
+    "P012",
+    "P013",
+    "P014",
+    "P015",
+    "P016",
+    "P017",
+    "P018",
+    "P019",
+    "P020",
+    "P021",
+    "P022",
+    "P023",
+    "P024",
+    "P025",
+    "P026",
+    "P027",
+    "P028",
+    "P029",
+    "P030",
+    "P031"
+  ],
+  "controls": "trueinit,infinit",
+  "scenarios": [
+    "scenario_n10_noise00",
+    "scenario_n10_noise10",
+    "scenario_n20_noise00",
+    "scenario_n20_noise10"
+  ],
+  "failures": []
+}

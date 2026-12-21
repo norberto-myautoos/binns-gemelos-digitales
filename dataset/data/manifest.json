@@ -1,0 +1,152 @@
+{
+  "seed": 42,
+  "n_patients": 32,
+  "fixed_params": {
+    "K": 1.0,
+    "gamma": 1.0,
+    "sigma": 0.1,
+    "c": 0.5,
+    "h": 0.5,
+    "delta": 0.1,
+    "kdeg": 0.1,
+    "kdrug": 0.5,
+    "T0": 0.1,
+    "E0": 0.2,
+    "R0": 0.0,
+    "t_min": 0.0,
+    "t_max": 30.0,
+    "t_dense": 301
+  },
+  "theta_ranges": {
+    "rho": [
+      0.1,
+      0.5
+    ],
+    "alpha": [
+      0.1,
+      1.0
+    ],
+    "beta": [
+      0.01,
+      0.2
+    ],
+    "mu": [
+      0.01,
+      0.2
+    ]
+  },
+  "n_obs_levels": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "noise_levels": [
+    0.0,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "u_E1": 0.0,
+  "scenarios": [
+    {
+      "scenario": "scenario_n05_noise00.csv",
+      "n_obs": 5,
+      "noise_frac": 0.0,
+      "rows": 160
+    },
+    {
+      "scenario": "scenario_n05_noise05.csv",
+      "n_obs": 5,
+      "noise_frac": 0.05,
+      "rows": 160
+    },
+    {
+      "scenario": "scenario_n05_noise10.csv",
+      "n_obs": 5,
+      "noise_frac": 0.1,
+      "rows": 160
+    },
+    {
+      "scenario": "scenario_n05_noise20.csv",
+      "n_obs": 5,
+      "noise_frac": 0.2,
+      "rows": 160
+    },
+    {
+      "scenario": "scenario_n10_noise00.csv",
+      "n_obs": 10,
+      "noise_frac": 0.0,
+      "rows": 320
+    },
+    {
+      "scenario": "scenario_n10_noise05.csv",
+      "n_obs": 10,
+      "noise_frac": 0.05,
+      "rows": 320
+    },
+    {
+      "scenario": "scenario_n10_noise10.csv",
+      "n_obs": 10,
+      "noise_frac": 0.1,
+      "rows": 320
+    },
+    {
+      "scenario": "scenario_n10_noise20.csv",
+      "n_obs": 10,
+      "noise_frac": 0.2,
+      "rows": 320
+    },
+    {
+      "scenario": "scenario_n15_noise00.csv",
+      "n_obs": 15,
+      "noise_frac": 0.0,
+      "rows": 480
+    },
+    {
+      "scenario": "scenario_n15_noise05.csv",
+      "n_obs": 15,
+      "noise_frac": 0.05,
+      "rows": 480
+    },
+    {
+      "scenario": "scenario_n15_noise10.csv",
+      "n_obs": 15,
+      "noise_frac": 0.1,
+      "rows": 480
+    },
+    {
+      "scenario": "scenario_n15_noise20.csv",
+      "n_obs": 15,
+      "noise_frac": 0.2,
+      "rows": 480
+    },
+    {
+      "scenario": "scenario_n20_noise00.csv",
+      "n_obs": 20,
+      "noise_frac": 0.0,
+      "rows": 640
+    },
+    {
+      "scenario": "scenario_n20_noise05.csv",
+      "n_obs": 20,
+      "noise_frac": 0.05,
+      "rows": 640
+    },
+    {
+      "scenario": "scenario_n20_noise10.csv",
+      "n_obs": 20,
+      "noise_frac": 0.1,
+      "rows": 640
+    },
+    {
+      "scenario": "scenario_n20_noise20.csv",
+      "n_obs": 20,
+      "noise_frac": 0.2,
+      "rows": 640
+    }
+  ],
+  "total_scenario_rows": 6400,
+  "trajectory_rows": 9632,
+  "ground_truth_rows": 32
+}

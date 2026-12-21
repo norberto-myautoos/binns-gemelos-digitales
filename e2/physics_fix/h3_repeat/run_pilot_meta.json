@@ -1,0 +1,12 @@
+{
+  "n_jobs": 70,
+  "n_ok": 70,
+  "n_fail": 0,
+  "elapsed_min": 11.1,
+  "patients": ["P000", "P001", "P002", "P003", "P004", "P005", "P006", "P007"],
+  "controls": "trueinit,infinit",
+  "scenarios": ["scenario_n10_noise00", "scenario_n10_noise10", "scenario_n20_noise00", "scenario_n20_noise10"],
+  "grads": true,
+  "failures": [],
+  "note": "Meta reconstruida tras el fallo de agregación del driver (la batería terminó 70/70; la agregación se hizo con analyze_h3.py)."
+}

@@ -1,0 +1,113 @@
+filas: 9600 | métodos: ['A_ode_direct', 'B_twostageIC_mufix', 'C_twostageIC_free', 'D_joint_physfix', 'E_joint_E1_hist'] | escenarios: ['scenario_n10_noise00', 'scenario_n10_noise10', 'scenario_n20_noise00', 'scenario_n20_noise10'] | variantes: ['beta_only', 'inferred', 'rest_only'] | intervenciones: ['pulse_t10_20', 'u0', 'u05_t10', 'u10_t00', 'u10_t10']
+sanidad u0: err_dT y err_dR = 0 en 1920 filas. OK
+
+Efecto verdadero (32 pacientes):
+                mean  median     max
+intervention                        
+pulse_t10_20  0.0007  0.0002  0.0049
+u0            0.0000  0.0000  0.0000
+u05_t10       0.0009  0.0002  0.0098
+u10_t00       0.0007  0.0002  0.0091
+u10_t10       0.0009  0.0002  0.0099
+                mean  median     max
+intervention                        
+pulse_t10_20  0.0000  0.0000  0.0015
+u0            0.0000  0.0000  0.0000
+u05_t10       0.0000  0.0000  0.0009
+u10_t00       0.0023  0.0008  0.0172
+u10_t10       0.0000  0.0000  0.0015
+                mean  median     max
+intervention                        
+pulse_t10_20  0.0179  0.0137  0.0927
+u0            0.0000  0.0000  0.0000
+u05_t10       0.0207  0.0151  0.1025
+u10_t00       0.0214  0.0153  0.1046
+u10_t10       0.0215  0.0153  0.1054
+
+Ablación (media sobre 4 escenarios x 4 intervenciones no nulas):
+            method   variant  rmse_dense  rmse_R  abs_err_dR_final  abs_err_dT_final  abs_err_dT_max
+      A_ode_direct beta_only      0.0009  0.0012            0.0009            0.0000          0.0000
+      A_ode_direct  inferred      0.0128  0.0011            0.0010            0.0001          0.0000
+      A_ode_direct rest_only      0.0130  0.0014            0.0012            0.0001          0.0001
+B_twostageIC_mufix beta_only      0.0031  0.0035            0.0035            0.0002          0.0001
+B_twostageIC_mufix  inferred      0.0177  0.0014            0.0013            0.0001          0.0002
+B_twostageIC_mufix rest_only      0.0184  0.0036            0.0031            0.0002          0.0002
+ C_twostageIC_free beta_only      0.0021  0.0027            0.0021            0.0001          0.0001
+ C_twostageIC_free  inferred      0.0167  0.0013            0.0012            0.0002          0.0001
+ C_twostageIC_free rest_only      0.0170  0.0028            0.0019            0.0002          0.0001
+   D_joint_physfix beta_only      0.0082  0.0101            0.0085            0.0004          0.0003
+   D_joint_physfix  inferred      0.1238  0.0131            0.0112            0.0007          0.0005
+   D_joint_physfix rest_only      0.1232  0.0083            0.0096            0.0007          0.0005
+   E_joint_E1_hist beta_only      0.0240  0.0273            0.0328            0.0024          0.0011
+   E_joint_E1_hist  inferred      0.1507  0.0394            0.0344            0.0013          0.0011
+   E_joint_E1_hist rest_only      0.1434  0.0109            0.0128            0.0008          0.0005
+
+Variante inferred, intervenciones no nulas, por ruido (media):
+                          rmse_dense  rmse_R  err_dR_final
+method             noise                                  
+A_ode_direct       0          0.0000  0.0000        0.0000
+                   10         0.0257  0.0022       -0.0000
+B_twostageIC_mufix 0          0.0092  0.0007        0.0006
+                   10         0.0262  0.0021        0.0008
+C_twostageIC_free  0          0.0068  0.0005        0.0004
+                   10         0.0265  0.0021        0.0006
+D_joint_physfix    0          0.1241  0.0131       -0.0048
+                   10         0.1235  0.0131       -0.0047
+E_joint_E1_hist    0          0.1502  0.0394        0.0340
+                   10         0.1512  0.0393        0.0340
+
+|err| medios por ruido:
+                            a_dR    a_dT
+method             noise                
+A_ode_direct       0      0.0000  0.0000
+                   10     0.0019  0.0001
+B_twostageIC_mufix 0      0.0006  0.0001
+                   10     0.0019  0.0002
+C_twostageIC_free  0      0.0005  0.0001
+                   10     0.0020  0.0002
+D_joint_physfix    0      0.0112  0.0007
+                   10     0.0112  0.0006
+E_joint_E1_hist    0      0.0343  0.0013
+                   10     0.0344  0.0013
+
+Por intervención, variante inferred (media sobre 4 escenarios):
+                                 rmse_dense    a_dR    a_dT
+method             intervention                            
+A_ode_direct       pulse_t10_20      0.0129  0.0007  0.0001
+                   u05_t10           0.0130  0.0010  0.0001
+                   u10_t00           0.0124  0.0011  0.0001
+                   u10_t10           0.0129  0.0011  0.0001
+B_twostageIC_mufix pulse_t10_20      0.0178  0.0007  0.0001
+                   u05_t10           0.0180  0.0013  0.0001
+                   u10_t00           0.0172  0.0015  0.0001
+                   u10_t10           0.0178  0.0015  0.0001
+C_twostageIC_free  pulse_t10_20      0.0168  0.0008  0.0001
+                   u05_t10           0.0169  0.0013  0.0001
+                   u10_t00           0.0161  0.0014  0.0002
+                   u10_t10           0.0168  0.0014  0.0002
+D_joint_physfix    pulse_t10_20      0.1247  0.0094  0.0006
+                   u05_t10           0.1270  0.0114  0.0007
+                   u10_t00           0.1190  0.0120  0.0006
+                   u10_t10           0.1245  0.0120  0.0008
+E_joint_E1_hist    pulse_t10_20      0.1534  0.0324  0.0012
+                   u05_t10           0.1569  0.0346  0.0013
+                   u10_t00           0.1393  0.0352  0.0012
+                   u10_t10           0.1531  0.0353  0.0014
+
+Wilcoxon pareado (variante inferred, interv. != u0):
+  abs_err_dR|B_twostageIC_mufix vs A_ode_direct: n=512 med_diff=+0.0002 p=3.365e-14 holm=1.346e-13
+  abs_err_dR|B_twostageIC_mufix vs C_twostageIC_free: n=512 med_diff=-0.0000 p=0.01573 holm=0.03146
+  abs_err_dR|B_twostageIC_mufix vs D_joint_physfix: n=512 med_diff=-0.0073 p=3.877e-81 holm=3.101e-80
+  abs_err_dR|B_twostageIC_mufix vs E_joint_E1_hist: n=512 med_diff=-0.0310 p=1.735e-85 holm=1.909e-84
+  rmse_dense|B_twostageIC_mufix vs A_ode_direct: n=512 med_diff=+0.0034 p=2.12e-23 holm=1.06e-22
+  rmse_dense|B_twostageIC_mufix vs C_twostageIC_free: n=512 med_diff=-0.0000 p=0.6263 holm=0.6263
+  rmse_dense|B_twostageIC_mufix vs D_joint_physfix: n=512 med_diff=-0.0572 p=7.121e-82 holm=7.121e-81
+  rmse_dense|B_twostageIC_mufix vs E_joint_E1_hist: n=512 med_diff=-0.1162 p=1.389e-85 holm=1.666e-84
+  abs_err_dT|B_twostageIC_mufix vs A_ode_direct: n=512 med_diff=+0.0000 p=1.629e-26 holm=9.771e-26
+  abs_err_dT|B_twostageIC_mufix vs C_twostageIC_free: n=512 med_diff=+0.0000 p=2.313e-09 holm=6.939e-09
+  abs_err_dT|B_twostageIC_mufix vs D_joint_physfix: n=512 med_diff=-0.0001 p=4.853e-68 holm=3.397e-67
+  abs_err_dT|B_twostageIC_mufix vs E_joint_E1_hist: n=512 med_diff=-0.0010 p=2.815e-81 holm=2.534e-80
+Shapiro |err_dR| B_twostageIC_mufix: W=0.626 p=7.26e-32 (n=512)
+Shapiro |err_dR| A_ode_direct: W=0.640 p=2.20e-31 (n=512)
+
+Escrito: e3_per_scenario.csv, e3_ablation.csv, e3_true_effect.csv, e3_stats.json

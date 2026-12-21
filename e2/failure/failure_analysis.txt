@@ -1,0 +1,212 @@
+======================================================================
+H2 lambda_phys sweep
+
+### lam=0.0 scenario_n10_noise00  (n_patients=8, scenarios=['scenario_n10_noise00'])
+  alpha  R2=-0.274  MAE=0.142  NMAE=0.158  pred_mean=0.500 pred_std=0.000 true_mean=0.421 true_std=0.150
+  beta   R2=-0.184  MAE=0.031  NMAE=0.163  pred_mean=0.100 pred_std=0.000 true_mean=0.085 true_std=0.036
+  mu     R2=-0.042  MAE=0.064  NMAE=0.338  pred_mean=0.100 pred_std=0.000 true_mean=0.114 true_std=0.068
+  rho    R2=-0.439  MAE=0.116  NMAE=0.290  pred_mean=0.300 pred_std=0.000 true_mean=0.369 true_std=0.105
+  rmse_dense mean=0.0255
+
+### lam=0.0 scenario_n10_noise10  (n_patients=8, scenarios=['scenario_n10_noise10'])
+  alpha  R2=-0.274  MAE=0.142  NMAE=0.158  pred_mean=0.500 pred_std=0.000 true_mean=0.421 true_std=0.150
+  beta   R2=-0.184  MAE=0.031  NMAE=0.163  pred_mean=0.100 pred_std=0.000 true_mean=0.085 true_std=0.036
+  mu     R2=-0.042  MAE=0.064  NMAE=0.338  pred_mean=0.100 pred_std=0.000 true_mean=0.114 true_std=0.068
+  rho    R2=-0.439  MAE=0.116  NMAE=0.290  pred_mean=0.300 pred_std=0.000 true_mean=0.369 true_std=0.105
+  rmse_dense mean=0.0617
+
+### lam=0.1 scenario_n10_noise00  (n_patients=8, scenarios=['scenario_n10_noise00'])
+  alpha  R2=+0.128  MAE=0.111  NMAE=0.123  pred_mean=0.406 pred_std=0.024 true_mean=0.421 true_std=0.150
+  beta   R2=-5.698  MAE=0.086  NMAE=0.453  pred_mean=0.171 pred_std=0.008 true_mean=0.085 true_std=0.036
+  mu     R2=+0.033  MAE=0.063  NMAE=0.331  pred_mean=0.106 pred_std=0.003 true_mean=0.114 true_std=0.068
+  rho    R2=+0.048  MAE=0.076  NMAE=0.189  pred_mean=0.402 pred_std=0.024 true_mean=0.369 true_std=0.105
+  rmse_dense mean=0.0253
+
+### lam=0.1 scenario_n10_noise10  (n_patients=8, scenarios=['scenario_n10_noise10'])
+  alpha  R2=+0.128  MAE=0.113  NMAE=0.125  pred_mean=0.406 pred_std=0.024 true_mean=0.421 true_std=0.150
+  beta   R2=-5.251  MAE=0.083  NMAE=0.436  pred_mean=0.168 pred_std=0.009 true_mean=0.085 true_std=0.036
+  mu     R2=+0.030  MAE=0.063  NMAE=0.332  pred_mean=0.107 pred_std=0.003 true_mean=0.114 true_std=0.068
+  rho    R2=+0.051  MAE=0.076  NMAE=0.190  pred_mean=0.399 pred_std=0.025 true_mean=0.369 true_std=0.105
+  rmse_dense mean=0.0608
+
+### lam=1.0 scenario_n10_noise00  (n_patients=8, scenarios=['scenario_n10_noise00'])
+  alpha  R2=+0.122  MAE=0.112  NMAE=0.125  pred_mean=0.405 pred_std=0.023 true_mean=0.421 true_std=0.150
+  beta   R2=-5.643  MAE=0.085  NMAE=0.450  pred_mean=0.170 pred_std=0.008 true_mean=0.085 true_std=0.036
+  mu     R2=+0.002  MAE=0.063  NMAE=0.334  pred_mean=0.104 pred_std=0.001 true_mean=0.114 true_std=0.068
+  rho    R2=+0.046  MAE=0.076  NMAE=0.189  pred_mean=0.402 pred_std=0.023 true_mean=0.369 true_std=0.105
+  rmse_dense mean=0.0286
+
+### lam=1.0 scenario_n10_noise10  (n_patients=8, scenarios=['scenario_n10_noise10'])
+  alpha  R2=+0.113  MAE=0.115  NMAE=0.127  pred_mean=0.406 pred_std=0.024 true_mean=0.421 true_std=0.150
+  beta   R2=-5.215  MAE=0.082  NMAE=0.434  pred_mean=0.167 pred_std=0.010 true_mean=0.085 true_std=0.036
+  mu     R2=+0.004  MAE=0.063  NMAE=0.334  pred_mean=0.105 pred_std=0.001 true_mean=0.114 true_std=0.068
+  rho    R2=+0.080  MAE=0.074  NMAE=0.185  pred_mean=0.399 pred_std=0.025 true_mean=0.369 true_std=0.105
+  rmse_dense mean=0.0585
+
+### lam=10.0 scenario_n10_noise00  (n_patients=8, scenarios=['scenario_n10_noise00'])
+  alpha  R2=+0.167  MAE=0.110  NMAE=0.122  pred_mean=0.398 pred_std=0.030 true_mean=0.421 true_std=0.150
+  beta   R2=-4.141  MAE=0.072  NMAE=0.378  pred_mean=0.157 pred_std=0.013 true_mean=0.085 true_std=0.036
+  mu     R2=-0.021  MAE=0.064  NMAE=0.339  pred_mean=0.105 pred_std=0.001 true_mean=0.114 true_std=0.068
+  rho    R2=-0.014  MAE=0.081  NMAE=0.202  pred_mean=0.405 pred_std=0.029 true_mean=0.369 true_std=0.105
+  rmse_dense mean=0.0644
+
+### lam=10.0 scenario_n10_noise10  (n_patients=8, scenarios=['scenario_n10_noise10'])
+  alpha  R2=+0.150  MAE=0.113  NMAE=0.126  pred_mean=0.399 pred_std=0.035 true_mean=0.421 true_std=0.150
+  beta   R2=-3.855  MAE=0.069  NMAE=0.365  pred_mean=0.154 pred_std=0.016 true_mean=0.085 true_std=0.036
+  mu     R2=-0.026  MAE=0.064  NMAE=0.339  pred_mean=0.105 pred_std=0.001 true_mean=0.114 true_std=0.068
+  rho    R2=+0.076  MAE=0.077  NMAE=0.192  pred_mean=0.402 pred_std=0.034 true_mean=0.369 true_std=0.105
+  rmse_dense mean=0.0771
+
+### lam=100.0 scenario_n10_noise00  (n_patients=8, scenarios=['scenario_n10_noise00'])
+  alpha  R2=+0.159  MAE=0.113  NMAE=0.126  pred_mean=0.453 pred_std=0.036 true_mean=0.421 true_std=0.150
+  beta   R2=-0.494  MAE=0.034  NMAE=0.179  pred_mean=0.108 pred_std=0.004 true_mean=0.085 true_std=0.036
+  mu     R2=-0.031  MAE=0.064  NMAE=0.338  pred_mean=0.102 pred_std=0.000 true_mean=0.114 true_std=0.068
+  rho    R2=-0.044  MAE=0.088  NMAE=0.221  pred_mean=0.334 pred_std=0.030 true_mean=0.369 true_std=0.105
+  rmse_dense mean=0.1915
+
+### lam=100.0 scenario_n10_noise10  (n_patients=8, scenarios=['scenario_n10_noise10'])
+  alpha  R2=+0.162  MAE=0.113  NMAE=0.125  pred_mean=0.448 pred_std=0.040 true_mean=0.421 true_std=0.150
+  beta   R2=-0.484  MAE=0.034  NMAE=0.178  pred_mean=0.109 pred_std=0.004 true_mean=0.085 true_std=0.036
+  mu     R2=-0.031  MAE=0.064  NMAE=0.338  pred_mean=0.102 pred_std=0.000 true_mean=0.114 true_std=0.068
+  rho    R2=+0.016  MAE=0.085  NMAE=0.212  pred_mean=0.337 pred_std=0.032 true_mean=0.369 true_std=0.105
+  rmse_dense mean=0.1905
+
+======================================================================
+H3 gradients (median over P000-P002, single member)
+
+-- grad_lam1.0 --
+  epoch   1: grad_theta_raw_L2=0.00902 grad_theta_L2=0.00265 grad_net_L2=0.8636 ratio net/theta_raw=96x loss_data=0.3932 loss_phys=0.0135
+  epoch   2: grad_theta_raw_L2=0.00891 grad_theta_L2=0.00259 grad_net_L2=0.7799 ratio net/theta_raw=87x loss_data=0.3522 loss_phys=0.0135
+  epoch   5: grad_theta_raw_L2=0.00867 grad_theta_L2=0.00251 grad_net_L2=0.6168 ratio net/theta_raw=71x loss_data=0.2522 loss_phys=0.0134
+  epoch  10: grad_theta_raw_L2=0.00844 grad_theta_L2=0.00256 grad_net_L2=0.4201 ratio net/theta_raw=50x loss_data=0.1344 loss_phys=0.0129
+  epoch  50: grad_theta_raw_L2=0.00081 grad_theta_L2=0.00028 grad_net_L2=0.0367 ratio net/theta_raw=46x loss_data=0.0285 loss_phys=0.0009
+  epoch 100: grad_theta_raw_L2=0.00065 grad_theta_L2=0.00022 grad_net_L2=0.0176 ratio net/theta_raw=27x loss_data=0.0174 loss_phys=0.0008
+  epoch 500: grad_theta_raw_L2=0.00102 grad_theta_L2=0.00032 grad_net_L2=0.0019 ratio net/theta_raw=2x loss_data=0.0013 loss_phys=0.0018
+
+-- grad_lam10.0 --
+  epoch   1: grad_theta_raw_L2=0.09019 grad_theta_L2=0.02647 grad_net_L2=0.9781 ratio net/theta_raw=11x loss_data=0.3932 loss_phys=0.0135
+  epoch   2: grad_theta_raw_L2=0.07826 grad_theta_L2=0.02180 grad_net_L2=0.8686 ratio net/theta_raw=11x loss_data=0.3577 loss_phys=0.0125
+  epoch   5: grad_theta_raw_L2=0.05528 grad_theta_L2=0.01347 grad_net_L2=0.6807 ratio net/theta_raw=12x loss_data=0.2681 loss_phys=0.0106
+  epoch  10: grad_theta_raw_L2=0.03752 grad_theta_L2=0.00880 grad_net_L2=0.5528 ratio net/theta_raw=15x loss_data=0.1544 loss_phys=0.0084
+  epoch  50: grad_theta_raw_L2=0.00273 grad_theta_L2=0.00095 grad_net_L2=0.0646 ratio net/theta_raw=24x loss_data=0.0301 loss_phys=0.0005
+  epoch 100: grad_theta_raw_L2=0.00330 grad_theta_L2=0.00114 grad_net_L2=0.0158 ratio net/theta_raw=5x loss_data=0.0202 loss_phys=0.0006
+  epoch 500: grad_theta_raw_L2=0.00654 grad_theta_L2=0.00205 grad_net_L2=0.0025 ratio net/theta_raw=0x loss_data=0.0049 loss_phys=0.0008
+
+======================================================================
+H3 init control: distance travelled from init (n10 noise00, P000-P007)
+  center-init P000: dist=0.180 dist_norm=0.523 final rho=0.419 alpha=0.390 beta=0.178 mu=0.104 true rho=0.410
+  center-init P001: dist=0.121 dist_norm=0.387 final rho=0.377 alpha=0.430 beta=0.162 mu=0.104 true rho=0.276
+  center-init P002: dist=0.155 dist_norm=0.470 final rho=0.400 alpha=0.407 beta=0.173 mu=0.104 true rho=0.443
+  center-init P003: dist=0.202 dist_norm=0.548 final rho=0.435 alpha=0.372 beta=0.177 mu=0.106 true rho=0.379
+  center-init P004: dist=0.125 dist_norm=0.383 final rho=0.380 alpha=0.425 beta=0.160 mu=0.104 true rho=0.138
+  center-init P005: dist=0.166 dist_norm=0.492 final rho=0.409 alpha=0.399 beta=0.175 mu=0.106 true rho=0.490
+  center-init P006: dist=0.194 dist_norm=0.544 final rho=0.428 alpha=0.378 beta=0.180 mu=0.102 true rho=0.404
+  center-init P007: dist=0.107 dist_norm=0.352 final rho=0.368 alpha=0.440 beta=0.157 mu=0.105 true rho=0.414
+  TRUE-init   P000: dist=0.234 dist_norm=0.674 final rho=0.597 alpha=0.285 beta=0.220 mu=0.083 true rho=0.410 alpha=0.393 beta=0.131 mu=0.079
+  TRUE-init   P001: dist=0.127 dist_norm=0.420 final rho=0.358 alpha=0.364 beta=0.183 mu=0.028 true rho=0.276 alpha=0.433 beta=0.115 mu=0.027
+  TRUE-init   P002: dist=0.209 dist_norm=0.596 final rho=0.600 alpha=0.412 beta=0.199 mu=0.034 true rho=0.443 alpha=0.523 beta=0.116 mu=0.032
+  TRUE-init   P003: dist=0.207 dist_norm=0.539 final rho=0.561 alpha=0.188 beta=0.118 mu=0.206 true rho=0.379 alpha=0.271 beta=0.068 mu=0.193
+  TRUE-init   P004: dist=0.084 dist_norm=0.180 final rho=0.204 alpha=0.166 beta=0.019 mu=0.190 true rho=0.138 alpha=0.217 beta=0.016 mu=0.183
+  TRUE-init   P005: dist=0.220 dist_norm=0.579 final rho=0.662 alpha=0.410 beta=0.162 mu=0.151 true rho=0.490 alpha=0.528 beta=0.093 mu=0.143
+  TRUE-init   P006: dist=0.226 dist_norm=0.546 final rho=0.606 alpha=0.209 beta=0.085 mu=0.064 true rho=0.404 alpha=0.304 beta=0.051 mu=0.061
+  TRUE-init   P007: dist=0.103 dist_norm=0.292 final rho=0.482 alpha=0.638 beta=0.130 mu=0.203 true rho=0.414 alpha=0.703 beta=0.088 mu=0.194
+  INFERRED-init P000: dist=0.230 dist_norm=0.605 final rho=0.611 alpha=0.282 beta=0.244 mu=0.109
+  INFERRED-init P001: dist=0.169 dist_norm=0.408 final rho=0.517 alpha=0.342 beta=0.197 mu=0.108
+  INFERRED-init P002: dist=0.211 dist_norm=0.522 final rho=0.578 alpha=0.303 beta=0.220 mu=0.109
+  INFERRED-init P003: dist=0.234 dist_norm=0.639 final rho=0.629 alpha=0.264 beta=0.252 mu=0.117
+
+### H3 true-init (control, n10 noise00)  (n_patients=8, scenarios=['scenario_n10_noise00'])
+  alpha  R2=+0.637  MAE=0.087  NMAE=0.097  pred_mean=0.334 pred_std=0.147 true_mean=0.421 true_std=0.150
+  beta   R2=-1.873  MAE=0.055  NMAE=0.288  pred_mean=0.139 pred_std=0.062 true_mean=0.085 true_std=0.036
+  mu     R2=+0.989  MAE=0.006  NMAE=0.032  pred_mean=0.120 pred_std=0.071 true_mean=0.114 true_std=0.068
+  rho    R2=-1.041  MAE=0.139  NMAE=0.349  pred_mean=0.509 pred_std=0.145 true_mean=0.369 true_std=0.105
+  rmse_dense mean=0.0265
+
+### H3 inferred-init (n10 noise00)  (n_patients=4, scenarios=['scenario_n10_noise00'])
+  alpha  R2=-1.100  MAE=0.107  NMAE=0.119  pred_mean=0.298 pred_std=0.029 true_mean=0.405 true_std=0.091
+  beta   R2=-27.625  MAE=0.121  NMAE=0.636  pred_mean=0.228 pred_std=0.022 true_mean=0.107 true_std=0.024
+  mu     R2=-0.074  MAE=0.066  NMAE=0.347  pred_mean=0.111 pred_std=0.004 true_mean=0.083 true_std=0.067
+  rho    R2=-10.368  MAE=0.207  NMAE=0.517  pred_mean=0.584 pred_std=0.043 true_mean=0.377 true_std=0.063
+  rmse_dense mean=0.0278
+
+======================================================================
+H4 frozen theta: final losses from train_logs
+
+-- H4 frozen_true --
+  scenario_n10_noise00: n=8 rmse_dense=0.0284 (std 0.0075) loss_data_final=0.00116 loss_phys_final=0.00232
+  scenario_n10_noise10: n=4 rmse_dense=0.0532 (std 0.0122) loss_data_final=0.00715 loss_phys_final=0.00281
+
+-- H4 frozen_inferred --
+  scenario_n10_noise00: n=8 rmse_dense=0.0278 (std 0.0077) loss_data_final=0.00112 loss_phys_final=0.00208
+  scenario_n10_noise10: n=4 rmse_dense=0.0530 (std 0.0125) loss_data_final=0.00715 loss_phys_final=0.00263
+
+-- H4 frozen_center --
+  scenario_n10_noise00: n=8 rmse_dense=0.0314 (std 0.0105) loss_data_final=0.00139 loss_phys_final=0.00292
+  scenario_n10_noise10: n=4 rmse_dense=0.0545 (std 0.0146) loss_data_final=0.00743 loss_phys_final=0.00357
+
+-- H2 lam1.0 (free theta, same config, for comparison) --
+  scenario_n10_noise00: n=8 rmse_dense=0.0286 loss_data_final=0.00120 loss_phys_final=0.00209
+  scenario_n10_noise10: n=8 rmse_dense=0.0585 loss_data_final=0.00635 loss_phys_final=0.00235
+  frozen_true n10/0% rmse_dense by patient: P000:0.036, P001:0.022, P002:0.031, P003:0.035, P004:0.016, P005:0.032, P006:0.034, P007:0.021
+  frozen_inferred n10/0% rmse_dense by patient: P000:0.035, P001:0.022, P002:0.030, P003:0.036, P004:0.015, P005:0.031, P006:0.033, P007:0.020
+  frozen_center n10/0% rmse_dense by patient: P000:0.039, P001:0.022, P002:0.033, P003:0.045, P004:0.016, P005:0.034, P006:0.041, P007:0.021
+
+======================================================================
+H5 mu fixed at true value
+
+### H5 mu_fixed scenario_n10_noise00  (n_patients=8, scenarios=['scenario_n10_noise00'])
+  alpha  R2=+0.123  MAE=0.112  NMAE=0.125  pred_mean=0.405 pred_std=0.023 true_mean=0.421 true_std=0.150
+  beta   R2=-5.650  MAE=0.085  NMAE=0.450  pred_mean=0.170 pred_std=0.008 true_mean=0.085 true_std=0.036
+  mu     R2=+1.000  MAE=0.000  NMAE=0.000  pred_mean=0.114 pred_std=0.068 true_mean=0.114 true_std=0.068
+  rho    R2=+0.045  MAE=0.076  NMAE=0.189  pred_mean=0.402 pred_std=0.024 true_mean=0.369 true_std=0.105
+  rmse_dense mean=0.0284
+
+### control free-theta lam1.0 scenario_n10_noise00  (n_patients=8, scenarios=['scenario_n10_noise00'])
+  alpha  R2=+0.122  MAE=0.112  NMAE=0.125  pred_mean=0.405 pred_std=0.023 true_mean=0.421 true_std=0.150
+  beta   R2=-5.643  MAE=0.085  NMAE=0.450  pred_mean=0.170 pred_std=0.008 true_mean=0.085 true_std=0.036
+  mu     R2=+0.002  MAE=0.063  NMAE=0.334  pred_mean=0.104 pred_std=0.001 true_mean=0.114 true_std=0.068
+  rho    R2=+0.046  MAE=0.076  NMAE=0.189  pred_mean=0.402 pred_std=0.023 true_mean=0.369 true_std=0.105
+  rmse_dense mean=0.0286
+
+### H5 mu_fixed scenario_n10_noise10  (n_patients=8, scenarios=['scenario_n10_noise10'])
+  alpha  R2=+0.115  MAE=0.115  NMAE=0.127  pred_mean=0.406 pred_std=0.024 true_mean=0.421 true_std=0.150
+  beta   R2=-5.227  MAE=0.082  NMAE=0.434  pred_mean=0.167 pred_std=0.010 true_mean=0.085 true_std=0.036
+  mu     R2=+1.000  MAE=0.000  NMAE=0.000  pred_mean=0.114 pred_std=0.068 true_mean=0.114 true_std=0.068
+  rho    R2=+0.078  MAE=0.074  NMAE=0.186  pred_mean=0.399 pred_std=0.026 true_mean=0.369 true_std=0.105
+  rmse_dense mean=0.0584
+
+### control free-theta lam1.0 scenario_n10_noise10  (n_patients=8, scenarios=['scenario_n10_noise10'])
+  alpha  R2=+0.113  MAE=0.115  NMAE=0.127  pred_mean=0.406 pred_std=0.024 true_mean=0.421 true_std=0.150
+  beta   R2=-5.215  MAE=0.082  NMAE=0.434  pred_mean=0.167 pred_std=0.010 true_mean=0.085 true_std=0.036
+  mu     R2=+0.004  MAE=0.063  NMAE=0.334  pred_mean=0.105 pred_std=0.001 true_mean=0.114 true_std=0.068
+  rho    R2=+0.080  MAE=0.074  NMAE=0.185  pred_mean=0.399 pred_std=0.025 true_mean=0.369 true_std=0.105
+  rmse_dense mean=0.0585
+
+### H5 mu_fixed scenario_n20_noise00  (n_patients=8, scenarios=['scenario_n20_noise00'])
+  alpha  R2=+0.124  MAE=0.112  NMAE=0.124  pred_mean=0.406 pred_std=0.023 true_mean=0.421 true_std=0.150
+  beta   R2=-5.552  MAE=0.085  NMAE=0.446  pred_mean=0.169 pred_std=0.008 true_mean=0.085 true_std=0.036
+  mu     R2=+1.000  MAE=0.000  NMAE=0.000  pred_mean=0.114 pred_std=0.068 true_mean=0.114 true_std=0.068
+  rho    R2=+0.053  MAE=0.075  NMAE=0.188  pred_mean=0.400 pred_std=0.023 true_mean=0.369 true_std=0.105
+  rmse_dense mean=0.0299
+
+### control free-theta lam1.0 scenario_n20_noise00  (n_patients=0, scenarios=[])
+  rmse_dense mean=nan
+
+======================================================================
+H1 landscape (from h1_landscape.csv)
+Traceback (most recent call last):
+  File "e2/failure/analyze_failure.py", line 124, in <module>
+    print(land.groupby(["noise", "kind", "s"]).agg(sse=("sse_obs", "mean"), rmse=("rmse_dense", "mean")).round(4).to_string())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.12/site-packages/pandas/util/_decorators.py", line 335, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.12/site-packages/pandas/core/frame.py", line 13788, in groupby
+    return DataFrameGroupBy(
+           ^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.12/site-packages/pandas/core/groupby/groupby.py", line 849, in __init__
+    grouper, exclusions, obj = get_grouper(
+                               ^^^^^^^^^^^^
+  File ".venv/lib/python3.12/site-packages/pandas/core/groupby/grouper.py", line 925, in get_grouper
+    raise KeyError(gpr)
+KeyError: 'noise'

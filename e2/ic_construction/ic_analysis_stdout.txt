@@ -1,0 +1,77 @@
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3038: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3038: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3038: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3038: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3038: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3038: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3038: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3038: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3038: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3038: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3038: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3038: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+method            binn_joint_A  control_true_dense  fixedphys_joint  ic_joint  ic_joint_tnorm  ic_twostage_free  ic_twostage_free_mufix  ic_twostage_tnorm_free  ic_twostage_tnorm_free_mufix  ode_direct  twostage_free  twostage_mu_fixed
+scenario                                                                                                                                                                                                                                   
+equi_n10_noise00         0.406                 1.0            0.471     0.415           0.586             0.451                   0.525                   0.649                         0.700       1.000          0.410              0.546
+equi_n10_noise10         0.407                 1.0            0.459     0.403           0.579             0.394                   0.449                   0.484                         0.511       0.463          0.399              0.469
+equi_n20_noise00         0.407                 1.0            0.465     0.447           0.584             0.451                   0.529                   0.663                         0.703       1.000          0.432              0.566
+equi_n20_noise10         0.407                 1.0            0.472     0.400           0.571             0.460                   0.506                   0.497                         0.549       0.532          0.437              0.534
+
+RMSE denso medio por método:
+method                  scenario        
+fixedphys_joint         equi_n10_noise00    0.0234
+                        equi_n10_noise10    0.0590
+                        equi_n20_noise00    0.0243
+                        equi_n20_noise10    0.0462
+ic_joint                equi_n10_noise00    2.8567
+                        equi_n10_noise10    3.8358
+                        equi_n20_noise00    2.4336
+                        equi_n20_noise10    3.8563
+ic_joint_tnorm          equi_n10_noise00    0.0174
+                        equi_n10_noise10    0.0445
+                        equi_n20_noise00    0.0180
+                        equi_n20_noise10    0.0362
+ic_twostage_free        equi_n10_noise00    0.0409
+                        equi_n10_noise10    0.0607
+                        equi_n20_noise00    0.0406
+                        equi_n20_noise10    0.0507
+ic_twostage_tnorm_free  equi_n10_noise00    0.0165
+                        equi_n10_noise10    0.0455
+                        equi_n20_noise00    0.0172
+                        equi_n20_noise10    0.0367

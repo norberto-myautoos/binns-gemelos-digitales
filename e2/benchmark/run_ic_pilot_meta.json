@@ -1,0 +1,22 @@
+{
+  "part": "ic",
+  "tag": "pilot",
+  "scenarios": [
+    "equi_n10_noise00",
+    "equi_n05_noise05"
+  ],
+  "patients": [
+    "P000",
+    "P001"
+  ],
+  "n_jobs_total": 4,
+  "n_done_this_run": 4,
+  "n_pending_at_start": 4,
+  "elapsed_s": 57.579100608825684,
+  "elapsed_per_job_s": {
+    "mean": 56.877167999744415,
+    "min": 56.16130757331848,
+    "max": 57.42331886291504,
+    "n": 4
+  }
+}

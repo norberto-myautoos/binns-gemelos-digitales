@@ -1,0 +1,24 @@
+{
+  "part": "joint",
+  "tag": "pilot",
+  "scenarios": [
+    "equi_n10_noise00",
+    "equi_n05_noise05"
+  ],
+  "patients": [
+    "P000",
+    "P001"
+  ],
+  "n_jobs_total": 4,
+  "n_done_this_run": 4,
+  "n_fail": 0,
+  "n_pending_at_start": 4,
+  "elapsed_s": 46.286498069763184,
+  "elapsed_per_job_s": {
+    "mean": 45.73975533246994,
+    "min": 45.25894284248352,
+    "max": 46.11917853355408,
+    "n": 4
+  },
+  "failures": []
+}

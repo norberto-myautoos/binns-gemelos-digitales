@@ -1,0 +1,86 @@
+{
+  "abs_err_dR|B_twostageIC_mufix vs A_ode_direct": {
+    "n": 512,
+    "median_diff": 0.00022264990107574402,
+    "mean_diff": 0.00031197991818280934,
+    "wilcoxon_p": 3.3649361071648376e-14,
+    "holm_p": 1.345974442865935e-13
+  },
+  "abs_err_dR|B_twostageIC_mufix vs C_twostageIC_free": {
+    "n": 512,
+    "median_diff": -2.335868159750263e-06,
+    "mean_diff": 6.752556204288263e-05,
+    "wilcoxon_p": 0.01572855032384438,
+    "holm_p": 0.03145710064768876
+  },
+  "abs_err_dR|B_twostageIC_mufix vs D_joint_physfix": {
+    "n": 512,
+    "median_diff": -0.007308071852717349,
+    "mean_diff": -0.00992914612366106,
+    "wilcoxon_p": 3.876690711363448e-81,
+    "holm_p": 3.1013525690907585e-80
+  },
+  "abs_err_dR|B_twostageIC_mufix vs E_joint_E1_hist": {
+    "n": 512,
+    "median_diff": -0.030998638655226805,
+    "mean_diff": -0.033084499168088116,
+    "wilcoxon_p": 1.735301670814447e-85,
+    "holm_p": 1.9088318378958915e-84
+  },
+  "rmse_dense|B_twostageIC_mufix vs A_ode_direct": {
+    "n": 512,
+    "median_diff": 0.003355010688621452,
+    "mean_diff": 0.004858107109627055,
+    "wilcoxon_p": 2.120161299623361e-23,
+    "holm_p": 1.0600806498116804e-22
+  },
+  "rmse_dense|B_twostageIC_mufix vs C_twostageIC_free": {
+    "n": 512,
+    "median_diff": -6.370658477951319e-06,
+    "mean_diff": 0.0010378079911497905,
+    "wilcoxon_p": 0.6262781773181498,
+    "holm_p": 0.6262781773181498
+  },
+  "rmse_dense|B_twostageIC_mufix vs D_joint_physfix": {
+    "n": 512,
+    "median_diff": -0.05723083802212725,
+    "mean_diff": -0.10610208311856437,
+    "wilcoxon_p": 7.120901049400591e-82,
+    "holm_p": 7.120901049400592e-81
+  },
+  "rmse_dense|B_twostageIC_mufix vs E_joint_E1_hist": {
+    "n": 512,
+    "median_diff": -0.11620880489818394,
+    "mean_diff": -0.13299168245523213,
+    "wilcoxon_p": 1.3885092849240914e-85,
+    "holm_p": 1.6662111419089098e-84
+  },
+  "abs_err_dT|B_twostageIC_mufix vs A_ode_direct": {
+    "n": 512,
+    "median_diff": 7.785005627209657e-06,
+    "mean_diff": 5.40779930445396e-05,
+    "wilcoxon_p": 1.6285292869015934e-26,
+    "holm_p": 9.771175721409561e-26
+  },
+  "abs_err_dT|B_twostageIC_mufix vs C_twostageIC_free": {
+    "n": 512,
+    "median_diff": 5.180180136305235e-07,
+    "mean_diff": -2.1835996026952417e-05,
+    "wilcoxon_p": 2.3130684020937997e-09,
+    "holm_p": 6.939205206281399e-09
+  },
+  "abs_err_dT|B_twostageIC_mufix vs D_joint_physfix": {
+    "n": 512,
+    "median_diff": -0.00012509391770781632,
+    "mean_diff": -0.0005216626975662777,
+    "wilcoxon_p": 4.8528562434531266e-68,
+    "holm_p": 3.396999370417189e-67
+  },
+  "abs_err_dT|B_twostageIC_mufix vs E_joint_E1_hist": {
+    "n": 512,
+    "median_diff": -0.0010089270418202371,
+    "mean_diff": -0.0011410047137937508,
+    "wilcoxon_p": 2.8150838752045805e-81,
+    "holm_p": 2.5335754876841226e-80
+  }
+}
